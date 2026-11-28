@@ -40,6 +40,38 @@ Thanks for stopping by!
 - Problem-Solving & Decision-Making
 - Adaptability & Continuous Learning
 
+## Tools & Technologies
+
+### AI & Automation
+- ChatGPT
+- n8n
+- Vbee
+
+### Data & Productivity
+- Google Sheets
+- Google Workspace
+- Spreadsheets
+- CRM
+
+### APIs & Integrations
+- Facebook API
+
+### Social Media & Digital Platforms
+- Facebook
+- Threads
+- TikTok
+- YouTube
+
+### Design & Content Creation
+- Canva
+- CapCut
+- Pinterest
+- AI Video Creation Tools
+
+### Development & Documentation
+- GitHub
+
+
 
 
 <!--
