@@ -1,4 +1,14 @@
-## Hi there 👋
+## About Me
+
+I'm a professional with 15+ years of experience across operations, production planning, business ownership, and financial consulting.
+
+I'm now focusing on **AI Safety, AI Evaluation, and Responsible AI**, building on my professional experience while developing new skills in the AI field.
+
+This GitHub profile is where I document my learning, showcase practical projects, and organize resources related to AI evaluation, model behavior, safety assessment, and data quality.
+
+I value clear thinking, careful analysis, and practical work. My goal is to keep learning, contribute to meaningful projects, and develop a deeper understanding of how to build safer and more reliable AI systems.
+
+Thanks for stopping by!
 
 <!--
 **nhung2686/nhung2686** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
