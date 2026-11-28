@@ -10,6 +10,15 @@ I value clear thinking, careful analysis, and practical work. My goal is to keep
 
 Thanks for stopping by!
 
+## Areas of Focus
+
+- **AI Safety & Responsible AI** – Exploring principles and practices for safer, more reliable AI systems.
+- **AI Evaluation** – Assessing model responses for accuracy, relevance, instruction-following, and consistency.
+- **Model Behavior Analysis** – Examining model performance, reasoning quality, and response patterns.
+- **Data Quality & Annotation** – Applying structured evaluation criteria, careful labeling, and quality control.
+- **Safety Assessment** – Identifying potential risks, reviewing policy compliance, and evaluating responsible AI behavior.
+
+
 <!--
 **nhung2686/nhung2686** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
