@@ -71,6 +71,19 @@ Thanks for stopping by!
 ### Development & Documentation
 - GitHub
 
+## Featured Projects
+
+### 1. AI Workflow & Automation
+Exploring practical applications of AI-powered workflows, process automation, and tool integrations to improve productivity and streamline tasks.
+
+**Tools:** n8n, ChatGPT, Google Sheets, APIs
+
+### 2. Do Hong Nhung – Writing Voice Guide
+A reusable writing framework developed from personal writing samples to maintain a consistent, natural, and human-centered voice across different communication contexts.
+
+**Applications:** Professional emails, cover letters, personal introductions, social media content, and business communication.
+
+
 
 
 
