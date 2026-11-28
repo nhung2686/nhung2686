@@ -18,6 +18,29 @@ Thanks for stopping by!
 - **Data Quality & Annotation** – Applying structured evaluation criteria, careful labeling, and quality control.
 - **Safety Assessment** – Identifying potential risks, reviewing policy compliance, and evaluating responsible AI behavior.
 
+## Core Competencies
+
+### Professional Background
+- Operations Management & Process Improvement
+- Production Planning & Coordination
+- Business Management & Ownership
+- Financial Analysis & Consulting
+
+### AI Evaluation & Quality Assessment
+- Response Quality Evaluation
+- Guideline Interpretation & Application
+- Accuracy and Consistency Assessment
+- Data Annotation & Classification
+- Quality Control & Error Identification
+- Structured Documentation & Reporting
+
+### Working Approach
+- Critical Thinking & Analytical Reasoning
+- Attention to Detail
+- Problem-Solving & Decision-Making
+- Adaptability & Continuous Learning
+
+
 
 <!--
 **nhung2686/nhung2686** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
