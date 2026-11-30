@@ -82,6 +82,7 @@ Exploring practical applications of AI-powered workflows, process automation, an
 A reusable writing framework developed from personal writing samples to maintain a consistent, natural, and human-centered voice across different communication contexts.
 
 **Applications:** Professional emails, cover letters, personal introductions, social media content, and business communication.
+![Do Hong Nhung Writing Voice Guide](do-hong-nhung-voice-guide.png)
 
 
 
