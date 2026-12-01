@@ -1,3 +1,4 @@
+![Do Hong Nhung – Writing Voice Guide](<Do Hong Nhung Writing Voice Guide.png>)
 ## About Me
 
 I'm a professional with 15+ years of experience across operations, production planning, business ownership, and financial consulting.
