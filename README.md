@@ -9,8 +9,6 @@ This GitHub profile is where I document my learning, showcase practical projects
 
 I value clear thinking, careful analysis, and practical work. My goal is to keep learning, contribute to meaningful projects, and develop a deeper understanding of how to build safer and more reliable AI systems.
 
-Thanks for stopping by!
-
 ## Areas of Focus
 
 - **AI Safety & Responsible AI** – Exploring principles and practices for safer, more reliable AI systems.
