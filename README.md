@@ -85,7 +85,6 @@ A reusable writing framework for consistent, natural, and professional communica
 [View Project](https://github.com/nhung2686/do-hong-nhung-writing-voice-guide)
 
 **Applications:** Professional emails, cover letters, personal introductions, social media content, and business communication.
-![Do Hong Nhung Writing Voice Guide](do-hong-nhung-voice-guide.png)
 
 
 
