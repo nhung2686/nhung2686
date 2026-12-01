@@ -79,7 +79,10 @@ Exploring practical applications of AI-powered workflows, process automation, an
 **Tools:** n8n, ChatGPT, Google Sheets, APIs
 
 ### 2. Do Hong Nhung – Writing Voice Guide
-A reusable writing framework developed from personal writing samples to maintain a consistent, natural, and human-centered voice across different communication contexts.
+
+A reusable writing framework for consistent, natural, and professional communication across different contexts.
+
+[View Project](https://github.com/nhung2686/do-hong-nhung-writing-voice-guide)
 
 **Applications:** Professional emails, cover letters, personal introductions, social media content, and business communication.
 ![Do Hong Nhung Writing Voice Guide](do-hong-nhung-voice-guide.png)
